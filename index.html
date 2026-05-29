@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gatinta Impresiones</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#e7b1bf;
+font-family:'Poppins',sans-serif;
+color:#4a3b3b;
+padding:30px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+background:#fffdfb;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 40px rgba(0,0,0,0.08);
+}
+
+.topbar{
+background:#e8c5e9;
+padding:12px;
+text-align:center;
+font-size:14px;
+font-weight:500;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 40px;
+background:#fffdfb;
+border-bottom:1px solid #f1e6df;
+}
+
+.logo{
+font-size:2.2rem;
+font-family:'Playfair Display',serif;
+font-weight:700;
+color:#d67ea4;
+}
+
+nav{
+display:flex;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#4a3b3b;
+font-weight:500;
+font-size:14px;
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+background:#f7d1dc;
+}
+
+.hero-text{
+padding:60px;
+}
+
+.hero-text h1{
+font-size:4.5rem;
+line-height:1;
+font-family:'Playfair Display',serif;
+margin-bottom:20px;
+color:#4f2f39;
+}
+
+.hero-text p{
+font-size:16px;
+margin-bottom:30px;
+line-height:1.7;
+max-width:500px;
+}
+
+.buttons{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.buttons a{
+background:#f3c94d;
+padding:14px 26px;
+border-radius:40px;
+text-decoration:none;
+color:#3d2c2c;
+font-weight:600;
+transition:0.3s;
+}
+
+.buttons a:hover{
+transform:translateY(-3px);
+}
+
+.hero-image{
+height:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.hero-image img{
+width:100%;
+max-width:450px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.categories{
+padding:70px 40px;
+text-align:center;
+background:#fffdfb;
+}
+
+.categories h2{
+font-family:'Playfair Display',serif;
+font-size:2.5rem;
+margin-bottom:50px;
+color:#5a4040;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+padding:30px;
+border-radius:30px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card:nth-child(1){
+background:#f6d4e0;
+}
+
+.card:nth-child(2){
+background:#fde8c6;
+}
+
+.card:nth-child(3){
+background:#d8eef4;
+}
+
+.card h3{
+font-family:'Playfair Display',serif;
+font-size:2rem;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:1.7;
+font-size:15px;
+}
+
+.banner{
+background:#e8c5e9;
+padding:20px;
+text-align:center;
+font-weight:600;
+font-size:14px;
+letter-spacing:1px;
+}
+
+.footer{
+padding:40px;
+text-align:center;
+background:#fffdfb;
+color:#7c6666;
+font-size:14px;
+}
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.hero-text{
+padding:40px;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:3.2rem;
+}
+
+.buttons{
+justify-content:center;
+}
+
+header{
+flex-direction:column;
+gap:20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="topbar">
+Bienvenido a Gatinta Impresiones ✨
+</div>
+
+<header>
+
+<div class="logo">
+Gatinta
+</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="https://instagram.com/gatinta_impresiones" target="_blank">Instagram</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Bienvenido</h1>
+
+<p>
+Diseño gráfico, stickers, impresiones, papelería creativa y productos personalizados
+para darle identidad única a tu emprendimiento.
+</p>
+
+<div class="buttons">
+
+<a href="https://wa.me/543704279732?text=Hola,%20quiero%20más%20info%20sobre%20tus%20servicios" target="_blank">
+WhatsApp
+</a>
+
+<a href="https://instagram.com/gatinta_impresiones" target="_blank">
+Instagram
+</a>
+
+<a href="#servicios">
+Servicios
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+<img src="imagen.jpg" alt="Imagen principal">
+</div>
+
+</section>
+
+<div class="banner">
+DISEÑO • IMPRESIONES • STICKERS • PAPELERÍA • PERSONALIZADOS
+</div>
+
+<section class="categories" id="servicios">
+
+<h2>Mis Servicios</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Diseño</h3>
+<p>
+Branding, logos, identidad visual y contenido para redes sociales.
+</p>
+</div>
+
+<div class="card">
+<h3>Impresiones</h3>
+<p>
+Stickers, etiquetas, packaging, tarjetas y productos impresos personalizados.
+</p>
+</div>
+
+<div class="card">
+<h3>Papelería</h3>
+<p>
+Diseños creativos para emprendimientos, eventos y productos únicos.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<div class="footer">
+© 2026 Gatinta Impresiones
+</div>
+
+</div>
+
+</body>
+</html>
